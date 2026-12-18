@@ -36,6 +36,8 @@ func CombineParameter(inputVideo string, frameImage string, maskImage string, fi
 		"-map", "0:a?",
 
 		// macOS VideoToolbox 硬體 H.264 編碼
+		"-fps_mode", "cfr",
+		"-r", "60",
 		"-c:v", "h264_videotoolbox",
 		"-b:v", "30M",
 		"-pix_fmt", "yuv420p",
